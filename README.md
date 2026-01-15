@@ -4,12 +4,8 @@
 - https://twitter.com/heismarcellin
 
 skills
-- Python
-- Javascript 
-- Linux server 
-- Mysql server 
-- WordPress 
-- Illustrator
-- Photoshop 
+-Frontend
+-Backend
+-Graphics Design
 
 
