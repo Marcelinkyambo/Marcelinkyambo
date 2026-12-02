@@ -12,7 +12,7 @@
 const marcellin = {
   role: ["IT Administrator", "Full-Stack Developer"],
   erp: ["Zoho Books", "Zoho Inventory", "Zoho People", "Odoo"],
-  builds: ["ERP implementations", "web & mobile apps", "API integrations", "automations"],
+  builds: ["ERP implementations", "web & mobile apps", "APIs"],
   superpower: "turning messy spreadsheets into real systems",
   motto: "If I do it twice, I automate it.",
 };
